@@ -2,7 +2,7 @@
 title: "Generierung von Bitlisten mit Hilfe von SQL am Beispiel einer Datum zu Monat Konvertierung"
 pubDate: 2015-12-09
 author: "Tobias Arnhold"
-description: "Ich hatte vor kurzem die Aufgabe erhalten eine Bitliste auf Basis eines Monats zu generieren. Bedeutet, ich habe einen String mit 31 Zeichen der je Zeichen…"
+description: "Eine Monats-Bitliste mit 31 Zeichen per SQL erzeugen, am Beispiel eines Dienstplans: mit Beispieldaten und Ergebnis."
 tags: ["apex", "sql"]
 source: "https://apex-at-work.blogspot.com/2015/12/generierung-von-bitlisten-mit-hilfe-von.html"
 lang: "de"

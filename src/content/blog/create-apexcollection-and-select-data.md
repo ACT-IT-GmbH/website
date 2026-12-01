@@ -2,7 +2,7 @@
 title: "CREATE an APEX_COLLECTION and SELECT the data via SQL Developer"
 pubDate: 2016-02-29
 author: "Tobias Arnhold"
-description: "Maybe this an old hat but a lot of people don't know how to use and analyze APEXCOLLECTION properly. For myself it is a good reminder and saves me about 2…"
+description: "How to create an APEX_COLLECTION, show its data in an APEX report and inspect it in SQL Developer, with the SQL for each step."
 tags: ["apex", "apex collection", "sql developer"]
 source: "https://apex-at-work.blogspot.com/2016/02/create-apexcollection-and-select-data.html"
 lang: "en"

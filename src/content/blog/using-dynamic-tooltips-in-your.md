@@ -2,7 +2,7 @@
 title: "Using dynamic tooltips in your Interactive Report"
 pubDate: 2016-05-31
 author: "Tobias Arnhold"
-description: "Inside an Interactive Report (IR) I had a comment column. The comments in this column could become really large and the users wanted the comments to be…"
+description: "Trim long comments in an Interactive Report and show the full text as a tooltip: extending the APEX Tooltip plugin by Daniel Hochleitner."
 tags: ["apex", "apex 5", "dynamic actions", "sql", "tooltip", "universal theme"]
 source: "https://apex-at-work.blogspot.com/2016/05/using-dynamic-tooltips-in-your.html"
 lang: "en"

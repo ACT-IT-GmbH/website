@@ -2,7 +2,7 @@
 title: "Importing XML file with invalid character 22 (U+0016)"
 pubDate: 2016-01-15
 author: "Tobias Arnhold"
-description: "I have to import a set of XML files from time to time. Most of those XML files can be imported with out any problems. But at least one file includes a…"
+description: "Oracle rejects an XML file with ORA-31011 and LPX-00217 because of the control character U+0016. How to find and remove it with Notepad++."
 tags: ["apex", "sql", "development tools", "tools", "xml"]
 source: "https://apex-at-work.blogspot.com/2016/01/importing-xml-file-with-invalid.html"
 lang: "en"

@@ -2,7 +2,7 @@
 title: "Eine verrückte Zeit endet..."
 pubDate: 2018-10-26
 author: "Tobias Arnhold"
-description: "ich habe leider eine schlechte Nachricht zu verkünden. Ich trete als Leitungskraft innerhalb der DOAG NextGen-Community zurück. Das kommt leider nicht nur…"
+description: "Warum Tobias Arnhold 2018 als Leitungskraft der DOAG NextGen-Community zurücktritt, und welche Vorstandsbeschlüsse dahinterstehen."
 tags: ["apex", "de"]
 source: "https://apex-at-work.blogspot.com/2018/10/eine-verruckte-zeit-endet.html"
 lang: "de"

@@ -2,7 +2,7 @@
 title: "SQL Developer: Quick Outline with SQL statements"
 pubDate: 2016-11-30
 author: "Tobias Arnhold"
-description: "Most of you probably know the \"Quick Outline\" function you have inside the SQL Developer. It helps you to easily jump between different functions/procedures…"
+description: "Jump between SQL statements in a long SQL Developer script like with Quick Outline: a package-body trick that works in SQL Developer 4.1."
 tags: ["apex", "sql", "sql developer"]
 source: "https://apex-at-work.blogspot.com/2016/11/sql-developer-quick-outline-with-sql.html"
 lang: "en"

@@ -2,7 +2,7 @@
 title: "Show all views including a specific string in the source code"
 pubDate: 2016-02-02
 author: "Tobias Arnhold"
-description: "Seems to be a simple problem and easy to fix. Actually it is not because if you try one of these examples then you will fail:"
+description: "Searching view source in Oracle fails with ORA-00932 and ORA-00997 because USER_VIEWS.TEXT is a LONG. A workaround with TO_LOB and a temporary table."
 tags: ["apex", "sql"]
 source: "https://apex-at-work.blogspot.com/2016/02/show-all-views-including-specific-string.html"
 lang: "en"
