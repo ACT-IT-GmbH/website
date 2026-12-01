@@ -84,4 +84,4 @@ from
   )
  ```
 
-![](/blog/oracle-sql-calculate-amount-of-workdays/bild-1.webp)
+![SQL Developer running the workdays query, result 3](/blog/oracle-sql-calculate-amount-of-workdays/bild-1.webp)

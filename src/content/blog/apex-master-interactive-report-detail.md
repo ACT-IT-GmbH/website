@@ -9,7 +9,7 @@ lang: "en"
 ---
 
 Since APEX 5 it is much easier to create master-detail pages with modal dialogs.
-![](/blog/apex-master-interactive-report-detail/bild-1.webp)
+![Master Detail Form icon from the APEX create page wizard](/blog/apex-master-interactive-report-detail/bild-1.webp)
 But there is still no declarative way to create a conditional row based column link.
 
 This blog post will show you a way how to create a conditional row based master - detail page.
@@ -48,7 +48,7 @@ This blog post will show you a way how to create a conditional row based master 
 2. Now we can create a APEX master detail page where the "Page Mode" of the detail page is set to:
 "**Modal Dialog**".
 
-   ![](/blog/apex-master-interactive-report-detail/bild-2.webp)
+   ![Page attributes with Page Mode set to Modal Dialog](/blog/apex-master-interactive-report-detail/bild-2.webp)
 
    The master page gets an Interactive Report with the above select statement.
 
@@ -67,19 +67,19 @@ Columns ID and NAME with be displayed as of type: "Plain Text".
 
    We created a custom link for our detail page.
 
-   ![](/blog/apex-master-interactive-report-detail/bild-3.webp)
+   ![Link Builder target: page 2, item P2_ID set to #ID#, clear cache 2](/blog/apex-master-interactive-report-detail/bild-3.webp)
 
    And the functionality to display the detail button conditionally is set by the column "CSS".
 
-   ![](/blog/apex-master-interactive-report-detail/bild-4.webp)
+   ![Column link attributes with class a-Button and style display:#CSS#](/blog/apex-master-interactive-report-detail/bild-4.webp)
 
    The result looks like this:
 
-   ![](/blog/apex-master-interactive-report-detail/bild-5.webp)
+   ![Interactive Report where only some rows show the detail button](/blog/apex-master-interactive-report-detail/bild-5.webp)
 
    You can even filter the button by some readable data:
 
-   ![](/blog/apex-master-interactive-report-detail/bild-6.webp)
+   ![Column filter with the values Not visited yet and Visited conference](/blog/apex-master-interactive-report-detail/bild-6.webp)
 
 **Security issue**:   
 On the detail page you need a validation to check if the user is allowed to edit the data of the transmitted ID. An alternative way is to update the select so that no ID value will be generated if the user has no rights.

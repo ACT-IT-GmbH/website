@@ -36,7 +36,7 @@ drop table TMP_MYVIEWS;
 ```
 
 Result:
-![](/blog/show-all-views-including-specific-string/bild-1.webp)
+![SQL Developer query using dbms_lob.instr on TMP_MYVIEWS, returning two views](/blog/show-all-views-including-specific-string/bild-1.webp)
 
 
 Strange is the fact that you can't do it with pure SQL:

@@ -8,7 +8,7 @@ source: "https://apex-at-work.blogspot.com/2019/04/die-inoffizielle-apex-connect
 lang: "de"
 ---
 
-![](/blog/die-inoffizielle-apex-connect-agenda/bild-1.png)Noch etwas mehr als einen Monat bis zur [APEX Connect 2019](https://apex.doag.org/de/home/) und so langsam steigt bei allen die Vorfreude. Dieses Jahr wird es neben dem voll gepackten offiziellen Programmplan auch die ein oder andere Community Aktivität zu erleben geben.  
+![APEX Connect 2019 vom 7. bis 9. Mai in Bonn, #APEXCONN19](/blog/die-inoffizielle-apex-connect-agenda/bild-1.png)Noch etwas mehr als einen Monat bis zur [APEX Connect 2019](https://apex.doag.org/de/home/) und so langsam steigt bei allen die Vorfreude. Dieses Jahr wird es neben dem voll gepackten offiziellen Programmplan auch die ein oder andere Community Aktivität zu erleben geben.  
   
 Aber eins nach dem Anderen. Zunächst mal der Verweis auf das aktuelle Vortragsprogramm:  
   
@@ -36,6 +36,6 @@ Damit ihr alles Wichtige auch während der Konferenz mit bekommt, meldet euch an
 
 **#orclapex #apexconn19**
 
-![](/blog/die-inoffizielle-apex-connect-agenda/bild-2.png)
+![Twitter-Suche nach #apexconn19 mit markiertem Reiter Latest](/blog/die-inoffizielle-apex-connect-agenda/bild-2.png)
 
 [https://twitter.com/search?f=tweets&vertical=default&q=%23orclAPEX%20OR%20%23APEXconn19](https://www.blogger.com/null)

@@ -2,7 +2,7 @@
 title: "Interactive Grid: Validation - Check for duplicated column entries over all rows"
 pubDate: 2020-04-01
 author: "Tobias Arnhold"
-description: "I had this situation now a few times and was always to lazy to write it down. :/"
+description: "An Interactive Grid validation that checks all rows for duplicate entries in one column, written as a PL/SQL function returning the error text."
 tags: ["apex", "interactive grid"]
 source: "https://apex-at-work.blogspot.com/2020/04/interactive-grid-validation-check-for.html"
 lang: "en"
@@ -12,11 +12,11 @@ I had this situation now a few times and was always to lazy to write it down. :/
   
 During my last task within the [fabe](https://fab.earth/) project I hat to create a validation to check for duplicated entries inside an Interactive Grid.  
 
-![](/blog/interactive-grid-validation-check-for-duplicated-column-entries-over-a/bild-1.png)
+![Interactive Grid Answers with the column Act as None of the above](/blog/interactive-grid-validation-check-for-duplicated-column-entries-over-a/bild-1.png)
 
 Whenever I add "None of the above" twice, an error should occur:
 
-![](/blog/interactive-grid-validation-check-for-duplicated-column-entries-over-a/bild-2.png)
+![Error message: Another answer was already set up with None of the above](/blog/interactive-grid-validation-check-for-duplicated-column-entries-over-a/bild-2.png)
 
 This blog post from Lino Schilde was a good start for my final solution:
   
@@ -83,4 +83,4 @@ create unique index ANSWER\_UK1 on ANSWER (
 **Tip of the day**  
 All those meeting clients (Skype, Zoom, Hangouts ...) can also be used for APEX friends and beer meetups. #beer #orclapex  
 
-![](/blog/interactive-grid-validation-check-for-duplicated-column-entries-over-a/bild-3.png)
+![Tweet by Aljaž Mali inviting to an online beer and orclapex call](/blog/interactive-grid-validation-check-for-duplicated-column-entries-over-a/bild-3.png)

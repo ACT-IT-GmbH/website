@@ -17,7 +17,7 @@ For example: Map Selector
 I want to select a certain position from a map. The map is called by a button and displayed via a modal dialog. The parameter for the default position are defined on the parent page. After I have chosen a particular position on the map the Latitude and Longitude parameter should be transmitted back towards the parent page.  
   
 
-![](/blog/modal-dialogs-part-1-intro/bild-1.png)
+![Search page with address fields and a modal dialog showing a map selector](/blog/modal-dialogs-part-1-intro/bild-1.png)
 
   
 In this introduction I will explain how you can do it with "Standard APEX" functionality.  
@@ -26,7 +26,7 @@ In the processing area I add a branch "After Submit" which gets executed by the 
 Info: This way opening a modal dialog may not work below APEX 18.1   
   
 
-![](/blog/modal-dialogs-part-1-intro/bild-2.png)
+![Branch with the Link Builder passing the P10 items to page 11](/blog/modal-dialogs-part-1-intro/bild-2.png)
 
   
 Now the modal dialog will open. On page load a dynamic action gets executed to create the map:  
@@ -54,7 +54,7 @@ apex.event.trigger(
 ...   
   
 
-![](/blog/modal-dialogs-part-1-intro/bild-3.png)
+![Dynamic action on the custom event setLatLon](/blog/modal-dialogs-part-1-intro/bild-3.png)
 
   
   
@@ -73,7 +73,7 @@ parent.location.reload();
 Unfortunately I couldn't find a way to send the items back to the parent page dynamically. I just couldn't react on the "Dialog Closed" event. I think it has to do with the explicit submit. The dynamic action handler has no idea about the modal dialog.  
   
 
-![](/blog/modal-dialogs-part-1-intro/bild-4.png)
+![Dynamic action on click with the jQuery selector .ui-dialog-titlebar-close](/blog/modal-dialogs-part-1-intro/bild-4.png)
 
   
   
@@ -82,4 +82,4 @@ Ps.: A separate blog post about open layers and open street map will come later.
 
 **Result**
 
-![](/blog/modal-dialogs-part-1-intro/bild-5.gif)
+![Animation of the search page opening the map dialog and returning latitude and longitude](/blog/modal-dialogs-part-1-intro/bild-5.gif)
