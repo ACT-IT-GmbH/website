@@ -21,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # Sitemap-lastmod liest das Commit-Datum je Seite
       - uses: withastro/action@v6
         with:
           node-version: 22

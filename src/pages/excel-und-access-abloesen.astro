@@ -5,7 +5,7 @@ import Steps from '../components/Steps.astro';
 import Faq from '../components/Faq.astro';
 import Kontakt from '../components/Kontakt.astro';
 import Stationsleiste from '../components/Stationsleiste.astro';
-const title = 'Excel-Listen ablösen durch eine Webanwendung | ACT! IT';
+const title = 'Excel-Listen ablösen durch eine Webanwendung | ACT! IT GmbH';
 const description = 'Aus gewachsenen Excel-Listen wird eine zentrale Webanwendung mit Oracle APEX: Rechte, Historie, Datenübernahme. Und wenn Excel reicht, sagen wir das.';
 const szenen = [
   { t: 'Drei Versionen, keine stimmt', p: 'Die Liste liegt auf dem Netzlaufwerk. Eine Person hat sie offen, alle anderen warten oder legen eine Kopie an. Welche Zahl gilt, weiß am Ende niemand.' },
@@ -35,7 +35,7 @@ const fragen = [
   { q: 'Was kostet das?', a: 'Das hängt vom Umfang ab. Nach dem ersten Gespräch und einem Blick auf Ihre Dateien können wir den Aufwand einschätzen.' },
 ];
 const jsonld = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: 'Excel-Listen ablösen durch eine Webanwendung', serviceType: 'Individualsoftware mit Oracle APEX', provider: { '@type': 'Organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu/' }, areaServed: 'DE', description },
+  { '@context': 'https://schema.org', '@type': 'Service', name: 'Excel-Listen ablösen durch eine Webanwendung', serviceType: 'Individualsoftware mit Oracle APEX', provider: { '@type': 'Organization', '@id': 'https://act-it.eu/#organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu/' }, areaServed: 'DE', description },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fragen.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---

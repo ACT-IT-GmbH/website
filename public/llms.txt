@@ -2,7 +2,7 @@
 
 > Die ACT! IT GmbH ist ein deutscher IT-Dienstleister, der Geschäftsanwendungen mit Oracle APEX entwickelt. Claim: „Aus Excel wird Anwendung.“
 
-Die ACT! IT GmbH wurde am 2. September 2021 in Frankfurt am Main gegründet und ist beim Amtsgericht Frankfurt am Main unter HRB 124420 eingetragen. Geschäftsführer sind André Monson, Christopher Berg und Tobias Arnhold. Das Team besteht aus vier Personen: André Monson, Anja Hildebrandt, Christopher Berg und Tobias Arnhold. Alle vier beraten und entwickeln. Das Team ist über Deutschland verteilt und arbeitet deutschlandweit, hauptsächlich remote. Die Anschrift steht im Impressum.
+Die ACT! IT GmbH wurde am 2. September 2021 in Frankfurt am Main gegründet und ist beim Amtsgericht Frankfurt am Main unter HRB 124420 eingetragen. Geschäftsführer sind André Monson, Christopher Berg und Tobias Arnhold. Das Team besteht aus vier Personen: André Monson, Anja Hildebrandt, Christopher Berg und Tobias Arnhold. Alle vier beraten und entwickeln. Das Team ist über Deutschland verteilt und arbeitet deutschlandweit, hauptsächlich remote. Sitz: Aschaffenburg; die vollständige Anschrift steht im Impressum.
 
 Das Team bringt zusammen über 30 Jahre Projekterfahrung mit Oracle-Datenbanken und Oracle APEX mit. Zu den Kunden gehören Siemens Energy AG, Lechwerke AG, DB Systel GmbH, Union Investment Management GmbH, Zweckverband Bodensee Wasserversorgung, Oberfinanzdirektion Baden-Württemberg, Bofrost GmbH, DB Regio AG, Volkswagen Financial Services AG, Landesamt für Bau und Liegenschaften und Heraeus Holding GmbH. Tobias Arnhold gehört zum Team der APEX Connect und verantwortet dort den APEX-Stream. Mitglieder der ACT! IT GmbH haben auf der APEX Connect vorgetragen: Anja Hildebrandt (2021, 2024), Tobias Arnhold (2023, 2024, 2025, 2026) und André Monson (2025). Christopher Berg veröffentlicht Oracle-APEX-Plugins als Open Source auf GitHub, darunter den APEX Shuttle Sorting Filter und Header Logo Link Replacement.
 
@@ -34,6 +34,8 @@ Das Angebot richtet sich an Unternehmen und Behörden. APEX läuft in einer Orac
 - [Website und Anfrage](https://act-it.eu/)
 - [Excel und Access ablösen](https://act-it.eu/excel-und-access-abloesen/)
 - [Oracle APEX Entwicklung](https://act-it.eu/oracle-apex/)
+- [Access-Datenbank ablösen](https://act-it.eu/access-datenbank-abloesen/)
+- [Bestehende APEX-Anwendung übernehmen](https://act-it.eu/apex-anwendung-uebernehmen/)
 - [Blog](https://act-it.eu/blog/)
 - [APEX Shuttle Sorting Filter auf GitHub](https://github.com/Choque/APEX-Shuttle-Sorting-Filter)
 - [Impressum](https://act-it.eu/impressum/)

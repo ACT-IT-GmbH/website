@@ -1,9 +1,24 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync } from 'node:fs';
+
+// lastmod: Blogbeiträge über pubDate, Seiten über den letzten Commit der Quelldatei (braucht fetch-depth: 0 im Workflow).
+const lastmod = (url) => {
+  const path = new URL(url).pathname.replace(/^\/|\/$/g, '');
+  const post = `src/content/blog/${path.replace(/^blog\//, '')}.md`;
+  if (path.startsWith('blog/') && existsSync(post)) {
+    const m = readFileSync(post, 'utf8').match(/^pubDate:\s*["']?([^"'\n]+)/m);
+    return m ? new Date(m[1]).toISOString() : undefined;
+  }
+  const file = [`src/pages/${path || 'index'}.astro`, `src/pages/${path}/index.astro`].find(existsSync);
+  if (!file) return undefined;
+  try { return execFileSync('git', ['log', '-1', '--format=%cI', '--', path === 'blog' ? 'src/content/blog' : file], { encoding: 'utf8' }).trim() || undefined; } catch { return undefined; }
+};
 
 export default defineConfig({
   site: 'https://act-it.eu',
-  integrations: [sitemap({ filter: (page) => !/\/(impressum|datenschutz)\/$/.test(page) })],
+  integrations: [sitemap({ filter: (page) => !/\/(impressum|datenschutz)\/$/.test(page), serialize: (item) => ({ ...item, lastmod: lastmod(item.url) }) })],
   build: { inlineStylesheets: 'auto' },
   markdown: { shikiConfig: { theme: 'github-light' } },
   // Old blog paths from the Jekyll site; GitHub Pages cannot send 301s, so Astro emits meta-refresh pages.

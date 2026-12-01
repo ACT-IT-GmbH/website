@@ -39,12 +39,12 @@ const fragen = [
   { q: 'Können wir KI in unsere bestehende APEX-Anwendung einbauen?', a: 'Ja, wenn die Anwendung auf APEX 26.1 oder neuer läuft. Ist sie älter, aktualisieren wir zuerst. Dann klären wir, welche Aufgabe die KI übernehmen soll und welche Daten sie dafür sehen darf. Den ersten Fall bauen wir als Prototyp, damit Sie sehen, ob das Ergebnis trägt.' },
 ];
 const jsonld = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: 'Oracle APEX Dienstleister: Entwicklung, Beratung und Betrieb', serviceType: 'Softwareentwicklung mit Oracle APEX', provider: { '@type': 'Organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu/' }, areaServed: 'DE', description },
+  { '@context': 'https://schema.org', '@type': 'Service', name: 'Oracle APEX Dienstleister: Entwicklung, Beratung und Betrieb', serviceType: 'Softwareentwicklung mit Oracle APEX', provider: { '@type': 'Organization', '@id': 'https://act-it.eu/#organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu/' }, areaServed: 'DE', description },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fragen.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
 <Base title={title} description={description} jsonld={jsonld}>
-  <SubHero title="Oracle APEX Dienstleister in Deutschland" lead="Neue Anwendung, Weiterentwicklung oder der Weg von Oracle Forms nach APEX: Wir übernehmen Anforderungen, Entwicklung, Projektleitung und Betrieb. Aus Aschaffenburg, deutschlandweit, mit einem Team, das seit über 30 Jahren mit Oracle-Datenbanken arbeitet." secondaryHref="#tun" secondaryLabel="Was wir für Sie tun" />
+  <SubHero title="Oracle APEX Dienstleister in Deutschland" lead="Die ACT! IT GmbH aus Aschaffenburg ist ein Oracle-APEX-Dienstleister mit vier Personen, die alle beraten und entwickeln. Wir bauen Geschäftsanwendungen, lösen Excel- und Access-Lösungen ab, übernehmen bestehende APEX-Anwendungen und bringen Oracle Forms nach APEX, deutschlandweit und hauptsächlich remote." secondaryHref="#tun" secondaryLabel="Was wir für Sie tun" />
 
   <Stationsleiste stops={[['wer','Wer wir sind'],['was','Was APEX ist'],['passt','Wofür APEX passt'],['tun','Was wir tun'],['ki','KI in APEX'],['wie','Wie wir arbeiten'],['fragen','Fragen'],['kontakt','Anfrage']]} />
 
