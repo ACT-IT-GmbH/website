@@ -18,7 +18,7 @@ auf das, was die NextGen geleistet hat, vertraut und mit Freude die Entwicklung
 und den Spirit mitverfolgt habt.  
   
 
-![](/blog/eine-verrueckte-zeit-endet/bild-1.jpg)
+![Straßenschild mit der Aufschrift Time to say goodbye](/blog/eine-verrueckte-zeit-endet/bild-1.jpg)
 
 Leider gab es vor kurzem mehrere
 Vorstandsbeschlüsse, die ein weiteres Engagement für mich praktisch unmöglich

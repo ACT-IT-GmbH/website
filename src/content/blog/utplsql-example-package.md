@@ -2,7 +2,7 @@
 title: "utPLSQL - Example Package"
 pubDate: 2020-04-22
 author: "Tobias Arnhold"
-description: "A few months ago I got an awesome task to do inside the fabe project:"
+description: "A first utPLSQL test package for an authentication package: resources to start with, naming rules for tests, package header, body and the test run."
 tags: ["apex", "beginners", "utplsql"]
 source: "https://apex-at-work.blogspot.com/2020/04/utplsql-example-package.html"
 lang: "en"
@@ -24,7 +24,7 @@ My personal favorite was this article he wrote for the DOAG magazine:
 [(German version: https://www.doag.org/formes/pubfiles/11888853/06\_2019-Red\_Stack-Samuel\_Nitsche-Aber\_das\_hat\_gestern\_noch\_funktioniert\_Testing\_mit\_utPLSQL.pdf)](https://www.doag.org/formes/pubfiles/11888853/06_2019-Red_Stack-Samuel_Nitsche-Aber_das_hat_gestern_noch_funktioniert_Testing_mit_utPLSQL.pdf)   
   
 A slide that explains the basic usage:  
-![](/blog/utplsql-example-package/bild-1.png)  
+![Slide utPLSQL basic usage: suite and test annotations, expect and to_equal, ut.run](/blog/utplsql-example-package/bild-1.png)  
   
 After a little private introduction I made my first attempt and had a discussion with the other Fabe team members about the code usage and naming rules. Well naming rules sounds harsh and we had a long discussion on the topic. Why? Because it is a damn important thing with several long-term consequences. Finally we as a team decided to do it like this:  
   

@@ -8,7 +8,7 @@ source: "https://apex-at-work.blogspot.com/2019/02/der-fahrplan-bis-zur-apex-con
 lang: "de"
 ---
 
-![](/blog/der-fahrplan-bis-zur-apex-connect-2019/bild-1.jpg)Im Mai 2017 hatte ich euch gefragt worauf ihr euch am meisten freut was die damals anstehende APEX Connect betraf.  
+![APEX Connect by DOAG, 7. bis 9. Mai 2019 in Bonn](/blog/der-fahrplan-bis-zur-apex-connect-2019/bild-1.jpg)Im Mai 2017 hatte ich euch gefragt worauf ihr euch am meisten freut was die damals anstehende APEX Connect betraf.  
 > APEX CONNECT 2017! What are you most excited about? <https://t.co/QgiyaTdjyI> [#apexconn17](https://twitter.com/hashtag/apexconn17?src=hash&ref_src=twsrc%5Etfw) [#orclapex](https://twitter.com/hashtag/orclapex?src=hash&ref_src=twsrc%5Etfw) [#SQL](https://twitter.com/hashtag/SQL?src=hash&ref_src=twsrc%5Etfw) [#oracle](https://twitter.com/hashtag/oracle?src=hash&ref_src=twsrc%5Etfw) [#JET](https://twitter.com/hashtag/JET?src=hash&ref_src=twsrc%5Etfw) [#community](https://twitter.com/hashtag/community?src=hash&ref_src=twsrc%5Etfw) [#UX](https://twitter.com/hashtag/UX?src=hash&ref_src=twsrc%5Etfw) [#nextgen](https://twitter.com/hashtag/nextgen?src=hash&ref_src=twsrc%5Etfw)
 >
 > — Tobias Arnhold 🌍 (@tobias\_arnhold) [May 4, 2017](https://twitter.com/tobias_arnhold/status/860234259189182465?ref_src=twsrc%5Etfw)
@@ -18,7 +18,7 @@ Nun schreiben wir das Jahr 2019 und bis zur Connect stehen noch einige Events vo
 Und falls Ihr euch fragt weshalb ich immer und immer wieder von "Spirit" rede, dann schaut euch mal den Artikel "#NextGenTrip18 — Community at Its Best" im [ORAWORLD Magazin](http://www.oraworld.org/home/) auf Seite 39 an. Dieser repräsentiert das Wort "Spirit" ganz gut. :)  
   
 
-![](/blog/der-fahrplan-bis-zur-apex-connect-2019/bild-2.png)
+![Gruppenfoto der DOAG NextGen-Community in Stockholm, #NextGenTrip18](/blog/der-fahrplan-bis-zur-apex-connect-2019/bild-2.png)
 
 [ORAWORLD - Issue #12/2018](http://www.oraworld.org/fileadmin/documents/12-ORAWORLD-k.pdf)
 
@@ -107,4 +107,4 @@ Mein Highlight dieses Jahr sind definitiv die Beginner Sessions.
 Geeignet für Newcomer, Studenten, ehemalige Forms-Entwickler, DBA's und alle die APEX näher kennenlernen möchten.  
   
 
-![](/blog/der-fahrplan-bis-zur-apex-connect-2019/bild-3.jpg)
+![Liste der Beginner Sessions im Programm der APEX Connect 2019](/blog/der-fahrplan-bis-zur-apex-connect-2019/bild-3.jpg)

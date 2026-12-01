@@ -23,7 +23,7 @@ What I need to do is to remove this character and re-import the XML file again.
 
 Luckily notepad++ brings a "regular expression" search engine which makes it easy to find:
 
-![](/blog/importing-xml-file-with-invalid/bild-1.webp)
+![Notepad++ find dialog in extended search mode, searching for the x16 control character](/blog/importing-xml-file-with-invalid/bild-1.webp)
 
 Search for: **\x16**  
 With "Search Mode" > "Extended"  

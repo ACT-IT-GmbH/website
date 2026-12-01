@@ -16,20 +16,20 @@ Wenn Sie diesen öffnen, dann sehen Sie alle installierten APEX Anwendungen die 
 **Export**  
 Über die Rechte Maustaste > Schnell-DDL > In Datei schreiben... können Sie die Anwendung exportieren.
 
-![](/blog/apex-anwendung-importen-und-exportieren/bild-1.webp)
+![SQL Developer: Kontextmenü einer APEX-Anwendung mit Schnell-DDL, In Datei speichern](/blog/apex-anwendung-importen-und-exportieren/bild-1.webp)
 
 **Import**  
 Rechte Maustaste auf Application Express, anschließend "Anwendung importieren..." auswählen.
 
-![](/blog/apex-anwendung-importen-und-exportieren/bild-2.webp)
+![SQL Developer: Kontextmenü von Application Express mit dem Eintrag Anwendung importieren](/blog/apex-anwendung-importen-und-exportieren/bild-2.webp)
 
 Natürlich können Sie auch im SQL Developer alle Installations-Optionen wie in APEX mitgeben.
 
-![](/blog/apex-anwendung-importen-und-exportieren/bild-3.webp)
+![Importdialog Schritt 2 von 3 mit Workspace, Anwendungsname und Anwendungs-ID](/blog/apex-anwendung-importen-und-exportieren/bild-3.webp)
 
 Und nun kommt etwas Neues!  
 Wenn die Installation gestartet ist, dann können Sie die komplette Installation im Log nachverfolgen.
 
-![](/blog/apex-anwendung-importen-und-exportieren/bild-4.webp)
+![Installationslog und Meldung: Anwendung erfolgreich importiert](/blog/apex-anwendung-importen-und-exportieren/bild-4.webp)
 
 Diese Info hat mir schon einmal mehrere Stunden Suche gespart. Denn falls Sie es hin bekommen eine APEX Anwendung zu zerstören, so dass der Import nicht mehr funktioniert. Können Sie mit Hilfe des SQL Developer's die genaue Stelle des Fehlers herausfinden und anschließend die Anwendung korrigieren und erneut exportieren.

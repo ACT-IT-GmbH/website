@@ -31,7 +31,7 @@ Ein Arzt arbeitet an einem Tag in einem speziellen Krankenhausabteil.
 Ziel ist es, für Abteil und Arzt eine Monats-Bitliste zu erstellen.  
 Heißt, an welchen Tagen im Monat arbeitet der Arzt in dem jeweiligen Abteil.
 
-![](/blog/generierung-von-bitlisten-mit-hilfe-von/bild-2.webp)
+![Abfrageergebnis: Chirurgische Klinik, Dr. Donald Duck und eine Tagesleiste aus 31 Bits](/blog/generierung-von-bitlisten-mit-hilfe-von/bild-2.webp)
 
 **Beispiel-DDL und -DML:**
 
@@ -181,7 +181,7 @@ FROM (
 
 In beiden Fällen kommt das gleiche Ergebnis raus.
 
-![](/blog/generierung-von-bitlisten-mit-hilfe-von/bild-3.webp)
+![Abfrageergebnis mit Tagesleisten für zehn Kombinationen aus Ort und Arzt](/blog/generierung-von-bitlisten-mit-hilfe-von/bild-3.webp)
 
 **IMHO:**  
 Ich würde Lösung 2 verwenden, da hier der wenigste DB-Traffic erzeugt wird.
@@ -201,7 +201,7 @@ SELECT utl_raw.BIT_AND( t.A, t.B )                                              
   FROM (SELECT '1110000001010100001000000011000' A, '0000000000000010110000000000000' B FROM dual) t
 ```
 
-![](/blog/generierung-von-bitlisten-mit-hilfe-von/bild-4.webp)
+![Abfrageergebnis mit den Bitlisten für SET_IN_A_AND_B, ONLY_SET_IN_A und SET_IN_A_OR_B](/blog/generierung-von-bitlisten-mit-hilfe-von/bild-4.webp)
 
 **Fazit:**
 

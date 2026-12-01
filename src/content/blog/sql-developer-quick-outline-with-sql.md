@@ -11,11 +11,11 @@ lang: "en"
 Most of you probably know the "Quick Outline" function you have inside the SQL Developer.  
 It helps you to easily jump between different functions/procedures inside a package.
 
-![](/blog/sql-developer-quick-outline-with-sql/bild-1.webp)
+![SQL Developer context menu with Quick Outline for a package body](/blog/sql-developer-quick-outline-with-sql/bild-1.webp)
 
 My colleague Holger told me about a bug in SQL Developer 3.x where you could use the "Outline" view with normal SQL files, too. Unfortunately in version 4 it didn't work anymore. So he stayed with version 3 for a long while. Otherwise he would had to scroll again instead of a short jump towards a specific SQL select.
 
-![](/blog/sql-developer-quick-outline-with-sql/bild-2.webp)
+![Long SQL worksheet with several statements](/blog/sql-developer-quick-outline-with-sql/bild-2.webp)
 
 A few days ago he asked me again if I knew a way how to easily jump between SQL statements inside a SQL file.   
 So I thought I talk to a SQL developer specialist "<a href="https://twitter.com/oraesque" rel="noopener noreferrer" target="_blank">Sabine Heimsath</a>". She knows all about those little tricks I have no clue about. But Sabine didn't know how to do it either.
@@ -49,8 +49,8 @@ function SQL_example_3_without_double_quote;
 end;
 ```
 
-![](/blog/sql-developer-quick-outline-with-sql/bild-3.webp)
+![Outline view listing the SQL statements wrapped as functions](/blog/sql-developer-quick-outline-with-sql/bild-3.webp)
 
 Finally a little GIF movie showing you the usage in action:
 
-![](/blog/sql-developer-quick-outline-with-sql/bild-4.webp)
+![Animation: jumping between SQL statements using the Outline view](/blog/sql-developer-quick-outline-with-sql/bild-4.webp)

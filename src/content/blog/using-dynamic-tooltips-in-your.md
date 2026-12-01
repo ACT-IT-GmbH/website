@@ -116,11 +116,11 @@ COMMENT_COL as plain text
 #COMMENT_COL#<div class="rep_complete_comment">#COMPLETE_COMMENT_COL#</div>
 ```
 
-![](/blog/using-dynamic-tooltips-in-your/bild-1.webp)
+![Column attributes of COMMENT_COL with an HTML expression and the static ID rep_comment](/blog/using-dynamic-tooltips-in-your/bild-1.webp)
 
 `COMPLETE_COMMENT_COL` as hidden column
 
-![](/blog/using-dynamic-tooltips-in-your/bild-2.webp)
+![COMPLETE_COMMENT_COL defined as hidden column](/blog/using-dynamic-tooltips-in-your/bild-2.webp)
 
 I also had to add a small css snippet in the page attributes > CSS > Inline to hide the complete comment:
 ```css
@@ -133,8 +133,8 @@ And as a last step I had to implement the tooltip plugin after refreshing the IR
 I used an advanced jQuery selector to get only those comments affected which had more then 60 characters.
 ```td[headers='rep_comment']:contains('...') ```
 
-![](/blog/using-dynamic-tooltips-in-your/bild-3.webp)
+![Dynamic action After Refresh with the APEX Tooltip plugin and a jQuery selector](/blog/using-dynamic-tooltips-in-your/bild-3.webp)
 
 The result looked like this:
 
-![](/blog/using-dynamic-tooltips-in-your/bild-4.webp)
+![Interactive Report showing the full comment as a tooltip](/blog/using-dynamic-tooltips-in-your/bild-4.webp)

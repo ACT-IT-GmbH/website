@@ -2,7 +2,7 @@
 title: "And the APEX Coin goes to..."
 pubDate: 2019-03-05
 author: "Tobias Arnhold"
-description: "And the APEX Coin goes to..."
+description: "Adrian Png started the APEX Challenge Coin to honour great APEX developers. Two coins came to Germany, and here is who received them and why."
 tags: ["apex"]
 source: "https://apex-at-work.blogspot.com/2019/03/and-apex-coin-goes-to.html"
 lang: "en"
@@ -11,7 +11,7 @@ lang: "en"
 And the APEX Coin goes to...  
   
 
-![](/blog/and-the-apex-coin-goes-to/bild-1.jpg)
+![Artwork reading a'pěks, #orclapex, with three APEX challenge coins](/blog/and-the-apex-coin-goes-to/bild-1.jpg)
 
   
   
@@ -24,13 +24,13 @@ In short: You can announce one or more great APEX developers who you think earn 
 But please read the full story here: [Announcing the APEX Challenge Coin](https://fuzziebrain.com/content/id/1727/)  
   
 
-![](/blog/and-the-apex-coin-goes-to/bild-2.png)
+![Blog post Announcing the APEX Challenge Coin with a photo of the USS Chafee](/blog/and-the-apex-coin-goes-to/bild-2.png)
 
   
 Of course I had to ask Adrian to send me 2 coins.  
   
 
-![](/blog/and-the-apex-coin-goes-to/bild-3.png)
+![Tweet by Adrian Png about sending APEX challenge coins to Germany, with a snowy street in Vancouver](/blog/and-the-apex-coin-goes-to/bild-3.png)
 
   
 Unfortunately I know to many great APEX developers only in Germany. How in hell will I ever be able to choose one???  
@@ -48,7 +48,7 @@ The main reason is the passionate work in supporting and helping "Woman in Tech"
 And the APEX Coin goes to... [Carolin Hagemann](https://twitter.com/CaroHagi) and [Sabine Heimsath](https://twitter.com/oraesque) !  
   
 
-![](/blog/and-the-apex-coin-goes-to/bild-4.png)
+![Portraits captioned Carolin Hagemann and Sabine Heimsath](/blog/and-the-apex-coin-goes-to/bild-4.png)
 
   
   

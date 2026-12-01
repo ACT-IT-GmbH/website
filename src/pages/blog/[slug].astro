@@ -46,6 +46,7 @@ const jsonld = [{
     <div class="body">
       {html ? <Fragment set:html={html} /> : <Content />}
     </div>
+    <p class="mehr" lang="de">ACT! IT entwickelt und betreut Anwendungen mit Oracle APEX. <a href="/oracle-apex/">Was wir als Oracle APEX Dienstleister tun</a></p>
     {source && <p class="source" lang="de">Zuerst erschienen auf <a href={source}>apex-at-work.blogspot.com</a></p>}
   </article>
 </Base>
@@ -100,5 +101,7 @@ const jsonld = [{
   .body :global(blockquote code) { background: var(--paper); padding: 0.05em 0.35em; border: 1px solid var(--rail-faint); }
   .body :global(:not(pre) > code) { background: var(--paper-deep); padding: 0.05em 0.35em; border: 1px solid var(--rail-faint); }
   .body :global(code) { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+  .mehr { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rail-faint); }
+  .mehr + .source { margin-top: 0; padding-top: 0; border-top: 0; }
   .source { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rail-faint); }
 </style>

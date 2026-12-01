@@ -2,7 +2,7 @@
 title: "SQL: Calculate the past time between two dates in percent"
 pubDate: 2015-11-06
 author: "Tobias Arnhold"
-description: "Just a simple example how easy APEX can handle this kind of problem."
+description: "A SQL query that returns how much time has passed between two dates in percent, shown in an APEX report with the Percent Graph column type."
 tags: ["apex", "sql"]
 source: "https://apex-at-work.blogspot.com/2015/11/sql-calculate-past-time-between-two.html"
 lang: "en"
@@ -70,8 +70,8 @@ order by date_from, date_until
 
 Now just a little column optimization
 
-![](/blog/sql-calculate-past-time-between-two/bild-1.webp)
+![Column IN_PERCENT with the type Percent Graph](/blog/sql-calculate-past-time-between-two/bild-1.webp)
 
 and the result looks like this "<a href="https://apex.oracle.com/pls/apex/f?p=73237" rel="noopener noreferrer" target="_blank">Time past between two date values in percent</a>":
 
-![](/blog/sql-calculate-past-time-between-two/bild-2.webp)
+![Report with From, Until, Value in % and a bar chart per row](/blog/sql-calculate-past-time-between-two/bild-2.webp)
