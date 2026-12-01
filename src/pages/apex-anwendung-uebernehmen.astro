@@ -41,7 +41,7 @@ const fragen = [
   { q: 'Was kostet die Übernahme?', a: 'Die Bestandsaufnahme ist ein festes Paket, dessen Umfang von der Größe der Anwendung abhängt. Danach nennen wir einen Satz für den laufenden Betrieb und schätzen Erweiterungen einzeln.' },
 ];
 const jsonld = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: 'Übernahme, Betrieb und Weiterentwicklung bestehender Oracle APEX Anwendungen', serviceType: 'Softwarebetrieb und Wartung mit Oracle APEX', provider: { '@type': 'Organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu/' }, areaServed: 'DE', description },
+  { '@context': 'https://schema.org', '@type': 'Service', name: 'Übernahme, Betrieb und Weiterentwicklung bestehender Oracle APEX Anwendungen', serviceType: 'Softwarebetrieb und Wartung mit Oracle APEX', provider: { '@type': 'Organization', '@id': 'https://act-it.eu/#organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu/' }, areaServed: 'DE', description },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fragen.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
@@ -78,6 +78,7 @@ const jsonld = [
         <h2>Was wir einzeln anbieten</h2>
         <ul class="liste">{extra.map((e) => <li>{e}</li>)}</ul>
         <p><a href="/oracle-apex/">Alles, was wir mit Oracle APEX tun</a></p>
+        <p>Aus dem Blog: <a href="/blog/apex-anwendung-importen-und-exportieren/">APEX-Anwendungen exportieren und importieren</a> und <a href="/blog/utplsql-example-package/" lang="en">utPLSQL - Example Package</a></p>
       </div>
     </div>
   </section>

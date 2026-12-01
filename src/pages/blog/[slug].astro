@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import sharp from 'sharp';
+import team from '../../data/team.json';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -21,6 +22,7 @@ if (html) {
   html = html.replace(/<img src="(\/[^"]+)"/g, (m, src) => `${m} ${sizes.get(src)}`);
 }
 const { title, pubDate, author, description, source, lang } = entry.data;
+const person = team.find((m) => m.name === author);
 const iso = pubDate.toISOString().slice(0, 10);
 const date = pubDate.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' });
 const jsonld = [{
@@ -30,8 +32,8 @@ const jsonld = [{
   datePublished: iso,
   inLanguage: lang,
   ...(description && { description }),
-  author: { '@type': 'Person', name: author },
-  publisher: { '@type': 'Organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu' },
+  author: { '@type': 'Person', name: author, ...(person && { '@id': `https://act-it.eu/#${person.img}`, url: person.linkedin }) },
+  publisher: { '@type': 'Organization', '@id': 'https://act-it.eu/#organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu' },
   mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
 }];
 ---

@@ -8,7 +8,7 @@ import Radar from '../components/Radar.astro';
 import team from '../data/team.json';
 import Icon from '../components/Icon.astro';
 
-const title = 'Excel und Access ablösen, Anwendungen mit Oracle APEX | ACT! IT GmbH';
+const title = 'Excel und Access ablösen mit Oracle APEX | ACT! IT GmbH';
 const description = 'Aus Excel wird Anwendung. Wir bauen Geschäftsanwendungen mit Oracle APEX, von der Anforderung bis zum Betrieb. Deutschlandweit, meist remote.';
 
 const saetze = [
@@ -62,19 +62,21 @@ const zuege = [
 const stops = [['anfang','So fängt es an'],['leistungen','Was wir bauen'],['vorgehen','Vorgehen'],['werte','Was uns auszeichnet'],['referenzen','Referenzen'],['team','Team'],['community','Community'],['fragen','Fragen'],['kontakt','Anfrage']];
 const stationen = [{ y: 14, n: 'Verstehen' }, { y: 40, n: 'Prototyp' }, { y: 66, n: 'Schritt für Schritt' }, { y: 90, n: 'Betrieb' }];
 
+const org = { '@id': 'https://act-it.eu/#organization' };
+const pid = (name: string) => ({ '@id': `https://act-it.eu/#${team.find((m) => m.name === name)!.img}` });
 const jsonld = [
   {
-    '@context': 'https://schema.org', '@type': 'Organization', name: 'ACT! IT GmbH', url: 'https://act-it.eu/', logo: 'https://act-it.eu/logo.svg',
+    '@context': 'https://schema.org', '@type': 'Organization', ...org, name: 'ACT! IT GmbH', url: 'https://act-it.eu/', logo: 'https://act-it.eu/logo.svg',
     foundingDate: '2021-09-02', foundingLocation: { '@type': 'Place', name: 'Frankfurt am Main' },
     address: { '@type': 'PostalAddress', streetAddress: 'Bessenbacher Weg 37', postalCode: '63739', addressLocality: 'Aschaffenburg', addressCountry: 'DE' }, areaServed: 'DE',
     description: 'IT-Dienstleister für Geschäftsanwendungen mit Oracle APEX: Anforderungserhebung, Entwicklung, Projektleitung, Betrieb und Weiterentwicklung aus einer Hand.',
     knowsAbout: ['Oracle APEX', 'Oracle Database', 'PL/SQL', 'PostgreSQL', 'Low-Code', 'Oracle Forms'],
-    founder: ['André Monson', 'Christopher Berg', 'Tobias Arnhold'].map((n) => ({ '@type': 'Person', name: n })),
-    employee: team.map((m) => ({ '@type': 'Person', name: m.name, jobTitle: m.role, sameAs: m.linkedin })),
-    sameAs: ['https://www.linkedin.com/company/act-it-gmbh/', ...team.map((m) => m.linkedin)],
+    founder: ['André Monson', 'Christopher Berg', 'Tobias Arnhold'].map(pid),
+    employee: team.map((m) => ({ '@type': 'Person', ...pid(m.name), name: m.name, jobTitle: m.role, sameAs: m.linkedin, worksFor: org })),
+    sameAs: ['https://www.linkedin.com/company/act-it-gmbh/'],
     makesOffer: ['Entwicklung von Geschäftsanwendungen mit Oracle APEX', 'Ablösung von Excel- und Access-Lösungen', 'Datenbankentwicklung für Oracle und PostgreSQL', 'Migration von Oracle Forms nach APEX', 'Anforderungserhebung, Projektleitung und Beratung', 'Betrieb und Weiterentwicklung bestehender APEX-Anwendungen'].map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s } })),
   },
-  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'ACT! IT GmbH', url: 'https://act-it.eu/', inLanguage: 'de' },
+  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': 'https://act-it.eu/#website', name: 'ACT! IT GmbH', url: 'https://act-it.eu/', inLanguage: 'de', publisher: org },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fragen.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
