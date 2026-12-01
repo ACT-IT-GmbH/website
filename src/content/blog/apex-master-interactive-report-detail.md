@@ -2,7 +2,7 @@
 title: "APEX Master (Interactive Report) - Detail (Modal Dialog) Form: Conditional Column Link"
 pubDate: 2016-06-15
 author: "Tobias Arnhold"
-description: "Since APEX 5 it is much easier to create master-detail pages with modal dialogs. But there is still no declarative way to create a conditional row based…"
+description: "Show the detail link in an Interactive Report only for some rows: a CSS column in the query, a link column with display:#CSS# and a note on security."
 tags: ["apex", "interactive report"]
 source: "https://apex-at-work.blogspot.com/2016/06/apex-master-interactive-report-detail.html"
 lang: "en"

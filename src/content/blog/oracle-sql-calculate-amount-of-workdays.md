@@ -2,7 +2,7 @@
 title: "Oracle SQL: Calculate the amount of workdays (Mon-Fri) between two dates"
 pubDate: 2015-03-13
 author: "Tobias Arnhold"
-description: "I searched the net for a problem in finding a way to calculate the workdays between two date values. After I tested a couple of solutions I focused to one…"
+description: "A single SQL expression that counts the workdays (Mon to Fri) between two dates in Oracle, without a helper function or extra select."
 tags: ["apex", "sql"]
 source: "https://apex-at-work.blogspot.com/2015/03/oracle-sql-calculate-amount-of-workdays.html"
 lang: "en"

@@ -2,7 +2,7 @@
 title: "APEX Anwendungen importieren und exportieren mit Hilfe des SQL Developers"
 pubDate: 2015-02-20
 author: "Tobias Arnhold"
-description: "Wussten Sie das der Oracle SQL Developer eine sehr gute APEX Integration bietet? Ich möchte dies Anhand der Import und Export Fähigkeit näher demonstrieren."
+description: "APEX-Anwendungen im SQL Developer exportieren und importieren: über das Kontextmenü von Application Express, Schritt für Schritt mit Screenshots."
 tags: ["apex", "sql developer", "apex issues", "development tools"]
 source: "https://apex-at-work.blogspot.com/2015/02/apex-anwendung-importen-und-exportieren.html"
 lang: "de"

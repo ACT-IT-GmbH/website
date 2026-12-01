@@ -2,7 +2,7 @@
 title: "Die inoffizielle APEX Connect Agenda"
 pubDate: 2019-04-01
 author: "Tobias Arnhold"
-description: "Noch etwas mehr als einen Monat bis zur APEX Connect 2019 und so langsam steigt bei allen die Vorfreude. Dieses Jahr wird es neben dem voll gepackten…"
+description: "Meetup, Community-Abende und Rahmenprogramm rund um die APEX Connect 2019 in Bonn (7. bis 9. Mai), zusätzlich zum offiziellen Vortragsprogramm."
 tags: ["apex"]
 source: "https://apex-at-work.blogspot.com/2019/04/die-inoffizielle-apex-connect-agenda.html"
 lang: "de"

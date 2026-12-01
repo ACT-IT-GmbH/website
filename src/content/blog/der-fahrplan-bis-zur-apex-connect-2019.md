@@ -2,7 +2,7 @@
 title: "Der Fahrplan bis zur APEX Connect 2019"
 pubDate: 2019-02-22
 author: "Tobias Arnhold"
-description: "Im Mai 2017 hatte ich euch gefragt worauf ihr euch am meisten freut was die damals anstehende APEX Connect betraf."
+description: "Rückblick auf die Umfrage zur APEX Connect 2017 und der Fahrplan zur APEX Connect 2019 vom 7. bis 9. Mai in Bonn."
 tags: ["apex", "apex plugin", "beginners", "de", "doag"]
 source: "https://apex-at-work.blogspot.com/2019/02/der-fahrplan-bis-zur-apex-connect-2019.html"
 lang: "de"
